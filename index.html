@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Varun Patil — MCA Student & Aspiring Software Developer. Portfolio showcasing projects, skills, and academic achievements." />
+  <title>Varun Patil | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { corePlugins: { preflight: false } }</script>
+</head>
+<body>
+
+<!-- ═══════ NAVBAR ═══════ -->
+<nav id="navbar">
+  <div class="container flex items-center justify-between">
+    <a href="#hero" class="nav-logo">VP</a>
+    <div class="nav-links flex items-center gap-8">
+      <a href="#personal" class="nav-link">About</a>
+      <a href="#academics" class="nav-link">Academics</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="#resume" class="btn-primary" style="font-size:.88rem;padding:10px 22px;">Resume</a>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="#personal"  class="mobile-nav-link" onclick="closeMobileNav()">About</a>
+    <a href="#academics" class="mobile-nav-link" onclick="closeMobileNav()">Academics</a>
+    <a href="#skills"    class="mobile-nav-link" onclick="closeMobileNav()">Skills</a>
+    <a href="#projects"  class="mobile-nav-link" onclick="closeMobileNav()">Projects</a>
+    <a href="#resume"    class="mobile-nav-link" onclick="closeMobileNav()">Resume</a>
+    <a href="#contact"   class="mobile-nav-link" onclick="closeMobileNav()">Contact</a>
+  </div>
+</nav>
+
+<!-- ═══════ HERO ═══════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="container relative" style="z-index:10;">
+    <div style="max-width:720px;">
+      <div class="hero-badge gsap-fade">
+        <span class="hero-badge-dot"></span>
+        Open to Internships &amp; Opportunities
+      </div>
+      <h1 class="hero-name gsap-slide-up" id="hero-name">Varun Patil</h1>
+      <p class="hero-role gsap-slide-up" id="hero-role">MCA Student &amp; Aspiring Software Developer</p>
+      <div class="hero-actions flex flex-wrap gap-4 gsap-slide-up">
+        <a href="#projects" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          View Projects
+        </a>
+        <a href="#contact" class="btn-secondary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Get In Touch
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <div class="scroll-mouse"><div class="scroll-mouse-dot"></div></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ═══════ PERSONAL DETAILS ═══════ -->
+<section id="personal" class="section">
+  <div class="container">
+    <div class="gsap-slide-up">
+      <p class="section-label">Who I Am</p>
+      <h2 class="section-title">Personal <span class="gradient-text">Details</span></h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="personal-grid" style="margin-bottom:20px;">
+      <div class="glass-card personal-item gsap-slide-up">
+        <div class="personal-icon">👤</div>
+        <p class="personal-label">Full Name</p>
+        <p class="personal-value" id="personal-fullname">Varun Patil</p>
+      </div>
+      <div class="glass-card personal-item gsap-slide-up">
+        <div class="personal-icon">🎂</div>
+        <p class="personal-label">Date of Birth</p>
+        <p class="personal-value" id="personal-dob">January 1, 2001</p>
+      </div>
+      <div class="glass-card personal-item gsap-slide-up">
+        <div class="personal-icon">📍</div>
+        <p class="personal-label">Location</p>
+        <p class="personal-value" id="personal-location">Karnataka, India</p>
+      </div>
+      <div class="glass-card personal-item gsap-slide-up">
+        <div class="personal-icon">🌐</div>
+        <p class="personal-label">Languages Known</p>
+        <p class="personal-value" id="personal-languages">English, Hindi, Kannada</p>
+      </div>
+    </div>
+    <div class="glass-card objective-card gsap-slide-up">
+      <p class="personal-label" style="margin-bottom:12px;">Career Objective</p>
+      <p id="personal-objective" style="color:var(--text-secondary);line-height:1.75;">
+        To leverage my knowledge in software development and problem-solving to contribute effectively to a forward-thinking organization, while continuously growing as a developer and delivering impactful, high-quality solutions.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ ACADEMICS ═══════ -->
+<section id="academics" class="section" style="background:linear-gradient(to bottom,var(--bg-secondary),var(--bg-primary));">
+  <div class="container">
+    <div class="gsap-slide-up">
+      <p class="section-label">Education</p>
+      <h2 class="section-title">Academic <span class="gradient-text">Journey</span></h2>
+      <div class="section-divider"></div>
+    </div>
+    <div style="max-width:680px;">
+      <div class="timeline" id="academics-list">
+        <!-- Rendered by script.js -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ SKILLS ═══════ -->
+<section id="skills" class="section">
+  <div class="container">
+    <div class="gsap-slide-up">
+      <p class="section-label">What I Know</p>
+      <h2 class="section-title">Skills &amp; <span class="gradient-text">Expertise</span></h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="skills-grid">
+      <div class="gsap-slide-up">
+        <div class="skills-category-title"><span class="cat-icon">💻</span>Technical Skills</div>
+        <div id="technical-skills-list"></div>
+      </div>
+      <div class="gsap-slide-up">
+        <div class="skills-category-title"><span class="cat-icon">🧠</span>Soft Skills</div>
+        <div id="soft-skills-list"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ PROJECTS ═══════ -->
+<section id="projects" class="section" style="background:linear-gradient(to bottom,var(--bg-primary),var(--bg-secondary));">
+  <div class="container">
+    <div class="gsap-slide-up">
+      <p class="section-label">What I've Built</p>
+      <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="projects-grid" id="projects-grid">
+      <div class="glass-card" style="height:320px;opacity:.5;">
+        <div style="width:100%;height:200px;background:rgba(255,255,255,.03);"></div>
+        <div style="padding:20px;">
+          <div style="width:60%;height:12px;background:rgba(255,255,255,.05);border-radius:6px;margin-bottom:10px;"></div>
+          <div style="width:85%;height:9px;background:rgba(255,255,255,.03);border-radius:5px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ RESUME ═══════ -->
+<section id="resume" class="section" style="text-align:center;">
+  <div class="container">
+    <div class="gsap-slide-up">
+      <p class="section-label">My Resume</p>
+      <h2 class="section-title">Download <span class="gradient-text">Resume</span></h2>
+      <div class="section-divider" style="margin:20px auto 60px;"></div>
+    </div>
+    <div class="glass-card resume-card gsap-slide-up">
+      <div class="resume-icon">📄</div>
+      <h3 class="resume-title">Varun Patil — Resume</h3>
+      <p class="resume-desc">View my complete resume including all my experiences, skills, and achievements.</p>
+      <div class="flex flex-wrap gap-4 justify-center">
+        <a id="resume-view-btn" href="#" target="_blank" class="btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          View Resume
+        </a>
+        <a id="resume-download-btn" href="#" download class="btn-secondary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ CONTACT ═══════ -->
+<section id="contact" class="section" style="background:linear-gradient(to bottom,var(--bg-secondary),var(--bg-primary));">
+  <div class="container">
+    <div class="gsap-slide-up">
+      <p class="section-label">Let's Connect</p>
+      <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      <div class="section-divider" style="margin:20px auto 60px;"></div>
+    </div>
+    <div class="contact-grid">
+      <a id="contact-email-link" href="mailto:varunpatil@email.com" class="glass-card contact-card gsap-fade">
+        <div class="contact-icon-wrap" style="background:rgba(99,102,241,.1);border:1px solid rgba(99,102,241,.2);">📧</div>
+        <div><p class="contact-label">Email</p><p class="contact-value" id="contact-email">varunpatil@email.com</p></div>
+      </a>
+      <a id="contact-phone-link" href="tel:+919876543210" class="glass-card contact-card gsap-fade">
+        <div class="contact-icon-wrap" style="background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.2);">📱</div>
+        <div><p class="contact-label">Phone</p><p class="contact-value" id="contact-phone">+91 98765 43210</p></div>
+      </a>
+      <a id="contact-linkedin-link" href="https://linkedin.com/in/varunpatil" target="_blank" class="glass-card contact-card gsap-fade">
+        <div class="contact-icon-wrap" style="background:rgba(14,165,233,.1);border:1px solid rgba(14,165,233,.2);">💼</div>
+        <div><p class="contact-label">LinkedIn</p><p class="contact-value" id="contact-linkedin">linkedin.com/in/varunpatil</p></div>
+      </a>
+      <a id="contact-github-link" href="https://github.com/varunpatil" target="_blank" class="glass-card contact-card gsap-fade">
+        <div class="contact-icon-wrap" style="background:rgba(168,85,247,.1);border:1px solid rgba(168,85,247,.2);">🐙</div>
+        <div><p class="contact-label">GitHub</p><p class="contact-value" id="contact-github">github.com/varunpatil</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ FOOTER ═══════ -->
+<footer class="footer">
+  <div class="container">
+    <p>© <span id="footer-year"></span> <span id="footer-name">Varun Patil</span>. Crafted with ❤️ &nbsp;|&nbsp; <a href="admin.html">Admin</a></p>
+  </div>
+</footer>
+
+<!-- Firebase CDN -->
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<!-- App -->
+<script src="firebase.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
